@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pour Ophélie ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- ACCUEIL -->
+    <section id="welcome-screen" class="card active">
+      <div class="badge">Édition spéciale Ophélie ✨</div>
+      <h1>Coucou Ophélie 🌸</h1>
+      <p class="subtitle">
+        Pas de panique, c’est pas un contrôle surprise de maths… juste un petit questionnaire
+        rien que pour toi (et un tout petit peu sur nous). Réponds tranquille, fais-toi plaisir et triche pas 👀
+      </p>
+      <button id="start-btn" class="btn-primary">Allez, c’est parti !</button>
+
+      <div class="welcome-footer">
+        <button id="open-live-modal-btn" type="button" class="secret-live-btn">
+          Accès live 🔒
+        </button>
+      </div>
+    </section>
+
+    <!-- QUESTIONNAIRE -->
+    <section id="quiz-screen" class="card">
+      <div class="progress-wrapper">
+        <div class="progress-text">
+          <span id="question-counter">Question 1 / 17</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <h2 id="question-title" class="question-title"></h2>
+      <p id="question-subtitle" class="question-subtitle"></p>
+
+      <div id="answer-area" class="answer-area"></div>
+
+      <p id="error-msg" class="error-msg" role="alert"></p>
+
+      <div class="actions">
+        <button id="prev-btn" class="btn-secondary">Retour</button>
+        <button id="next-btn" class="btn-primary">Suivant</button>
+      </div>
+    </section>
+
+    <!-- GIROUETTE DE CHARGEMENT DISCRÈTE -->
+    <section id="loading-screen" class="card center-text">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="loading-text" class="loading-text">Chargement de la question suivante…</p>
+    </section>
+
+    <!-- ÉCRAN FINAL : FERME LES YEUX -->
+    <section id="final-screen" class="card center-text final-card">
+      <div class="sparkle">✨</div>
+      <h1 class="final-title">Bravo Ophélie…</h1>
+      <p class="final-text">
+        T’as survécu jusqu’au bout ! Il reste juste une toute dernière étape pour débloquer la fin.
+      </p>
+      <div class="close-eyes-box">
+        <p class="instruction">Pose ton téléphone deux secondes…</p>
+        <p class="big-reveal">Ferme les yeux 🙈🤍</p>
+        <p class="small-note">(Promis aucune vanne ni photo dossier… garde les yeux bien fermés.)</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODALE CODE SECRET POUR LE LIVE -->
+  <div id="code-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-card">
+      <h3>Accès au suivi en direct 🔒</h3>
+      <p class="modal-sub">Entre le code pour ouvrir la vue en direct.</p>
+      <form id="code-form">
+        <input
+          id="code-input"
+          type="password"
+          inputmode="numeric"
+          placeholder="Code secret…"
+          autocomplete="off"
+        />
+        <p id="code-error" class="error-msg"></p>
+        <div class="actions">
+          <button id="close-modal-btn" type="button" class="btn-secondary">Annuler</button>
+          <button type="submit" class="btn-primary">Entrer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Firebase SDK (compat) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
