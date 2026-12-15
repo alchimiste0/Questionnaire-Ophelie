@@ -8,6 +8,7 @@ const DB_SECRET_PATH = "ophelie_session_privee";
 const FIREBASE_CONFIG = {
   apiKey: "AIzaSyBeoQFYwtR3L-il7_vIpaIqkBjbrxwb_Kg",
   authDomain: "questionnaire-a21e4.firebaseapp.com",
+  databaseURL: "https://console.firebase.google.com/project/questionnaire-a21e4/database/questionnaire-a21e4-default-rtdb/data/~2F",
   projectId: "questionnaire-a21e4",
   storageBucket: "questionnaire-a21e4.firebasestorage.app",
   messagingSenderId: "293956333467",
